@@ -31,6 +31,7 @@ include('header.php'); ?>
 // ---------- Contact form handling (server-side validation, session captcha, honeypot, correct mail headers) ----------
 $errors = [];
 $sent = false;
+$mailSent = false;
 $waUrl = '';
 $old = ['name' => '', 'email' => '', 'phone' => '', 'subject' => '', 'message' => ''];
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -63,7 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $html .= '<tr><td style="width:120px"><strong>' . $label . '</strong></td><td>' . $val . '</td></tr>';
             }
             $html .= '<tr><td colspan="2"><strong>Message</strong><br>' . nl2br(e($old['message'])) . '</td></tr></table></body></html>';
-            send_site_mail('New enquiry from ' . $old['name'] . ' – ' . $old['subject'], $html, $old['email'], $old['name']);
+            $mailSent = send_site_mail('New enquiry from ' . $old['name'] . ' – ' . $old['subject'], $html, $old['email'], $old['name']);
             // Email is the backup for Brinda; the visitor is sent on to WhatsApp even if mail() fails on this host.
             $sent = true;
             $waUrl = enquiry_whatsapp_url($old);
@@ -78,7 +79,7 @@ $fe = function ($k) use ($errors) { return isset($errors[$k]) ? '<span class="er
                 <div class="col-md-4 col-sm-4">
                     <h2 class="text-med text-uppercase letter-spacing-1 black-text font-weight-600">Contact Info</h2>
                         <div class="wide-separator-line bg-mid-gray no-margin-lr"></div>
-                        <p class="black-text no-margin-bottom"><strong>Mob.</strong> <a href="tel:<?= e(PHONE) ?>"><?= e(PHONE) ?></a></p><br>
+                        <p class="black-text no-margin-bottom"><strong>Mob.</strong> <a href="tel:<?= e(PHONE) ?>"><?= e(PHONE_DISPLAY) ?></a></p><br>
                         <p class="black-text"><strong>WhatsApp.</strong> <a href="<?= e(whatsapp_url('Hi Briti Yoga, I would like to book a class.')) ?>" target="_blank" rel="noopener">Chat with us</a></p>
                         <p class="black-text"><strong>Email.</strong> <a href="mailto:<?= e(EMAIL) ?>"><?= e(EMAIL) ?></a></p>
                         <p class="black-text"><strong>Location.</strong> <?= e(location_line()) ?></p>
@@ -96,7 +97,11 @@ $fe = function ($k) use ($errors) { return isset($errors[$k]) ? '<span class="er
                  <div class="col-md-8 col-sm-8">
                     <h2 class="text-med text-uppercase letter-spacing-1 black-text font-weight-600">Enquire Now</h2>
 <?php if ($sent): ?>
+<?php if ($waUrl && !$mailSent): ?>
+                    <p class="form-msg err" role="status">Thanks, <?= e($old['name']) ?>! We couldn't send your message by email just now, but you can reach Brinda straight away on WhatsApp.</p>
+<?php else: ?>
                     <p class="form-msg ok" role="status">Thank you! Your message has been sent. Brinda will get back to you soon.<?= $waUrl ? ' Continue on WhatsApp for a faster reply.' : '' ?></p>
+<?php endif; ?>
 <?php if ($waUrl): ?>
                     <p class="form-wa-wrap">
                         <a class="form-wa-btn" id="form-wa-continue" href="<?= e($waUrl) ?>">
@@ -149,7 +154,7 @@ $fe = function ($k) use ($errors) { return isset($errors[$k]) ? '<span class="er
                             <?= $fe('captcha') ?>
                         </div>
                         <div class="form-submit mt-3">
-                            <button class="btn btn-small margin-one" type="submit" name="submit">SUBMIT &nbsp;<i class="fa fa-long-arrow-right" aria-hidden="true"></i></button>
+                            <button class="btn btn-small margin-one" type="submit">SUBMIT &nbsp;<i class="fa fa-long-arrow-right" aria-hidden="true"></i></button>
                         </div>
                         <p class="text-extra-small grey-text">We use your details only to reply to your enquiry. See our <a href="privacy-policy.php">Privacy Policy</a>.</p>
                     </form>

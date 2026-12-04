@@ -6,7 +6,7 @@
                     <div class="col-md-3 col-lg-3 col-sm-3 col-xs-12">
                         <img src="<?= R ?>images-new/footer-logo.png" class="footer-logo img-responsive" alt="Briti Yoga logo" width="284" height="108" loading="lazy" style="width: 50%;margin: 0 auto;"><br>
                         <ul class="footer-contact bl-pera text-extra-small grey-text">
-                            <li><i class="fa fa-mobile white-text" aria-hidden="true"></i><a class="grey-text" href="tel:<?= e(PHONE) ?>"><?= e(PHONE) ?></a></li>
+                            <li><i class="fa fa-mobile white-text" aria-hidden="true"></i><a class="grey-text" href="tel:<?= e(PHONE) ?>"><?= e(PHONE_DISPLAY) ?></a></li>
                             <li><i class="fa fa-envelope white-text" aria-hidden="true"></i><a class="grey-text" href="mailto:<?= e(EMAIL) ?>"><?= e(EMAIL) ?></a></li>
                             <li><i class="fa fa-map-marker white-text" aria-hidden="true"></i><span><?= e(location_line()) ?></span></li>
                         </ul>

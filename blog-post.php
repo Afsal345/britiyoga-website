@@ -100,7 +100,7 @@ include 'header.php';
                     <div class="post-cta">
                         <h2>Book a class with Briti Yoga</h2>
                         <p>Private, group, corporate and therapeutic yoga in <?= e(areas_text()) ?> – at home, at work or online. Start with a demo class.</p>
-                        <a class="btn-cta btn-wa" href="<?= e(whatsapp_url('Hi Briti Yoga, I read "' . $post['title'] . '" and would like to book a class.')) ?>" target="_blank" rel="noopener"><i class="fa fa-whatsapp" aria-hidden="true"></i> WhatsApp <?= e(PHONE) ?></a>
+                        <a class="btn-cta btn-wa" href="<?= e(whatsapp_url('Hi Briti Yoga, I read "' . $post['title'] . '" and would like to book a class.')) ?>" target="_blank" rel="noopener"><i class="fa fa-whatsapp" aria-hidden="true"></i> WhatsApp <?= e(PHONE_DISPLAY) ?></a>
                         <a class="btn-cta btn-contact" href="<?= R ?>contact.php">Send an enquiry</a>
                     </div>
                 </div>

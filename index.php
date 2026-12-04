@@ -503,7 +503,7 @@ $homeFaqs = [
 <?php elseif ($nl === 'invalid'): ?>
     <p class="form-msg err text-center" role="alert">Please enter a valid email address.</p>
 <?php elseif ($nl === 'error'): ?>
-    <p class="form-msg err text-center" role="alert">Sorry, something went wrong. Please try again or email us at <?= e(EMAIL) ?>.</p>
+    <p class="form-msg err text-center" role="alert">Sorry, we couldn't add your email just now. Please message us on <a href="<?= e(whatsapp_url('Hi Briti Yoga, I would like to subscribe to your newsletter.')) ?>" target="_blank" rel="noopener" style="text-decoration:underline">WhatsApp</a> or email <a href="mailto:<?= e(EMAIL) ?>" style="text-decoration:underline"><?= e(EMAIL) ?></a>.</p>
 <?php endif; ?>
   </div>
 

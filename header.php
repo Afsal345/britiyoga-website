@@ -83,7 +83,7 @@ if (!empty($extraHead)) echo $extraHead;
                     <div class="col-md-2 col-xs-12 col-sm-3">
                         <div class="left-location text-left">
                             <span class="sc-icon"><i class="fa fa-phone green-icon" aria-hidden="true"></i></span>
-                            <span class="sc-text grey-text"><a class="grey-text" href="tel:<?= e(PHONE) ?>"><?= e(PHONE) ?></a></span>
+                            <span class="sc-text grey-text"><a class="grey-text" href="tel:<?= e(PHONE) ?>"><?= e(PHONE_DISPLAY) ?></a></span>
                         </div>
                     </div>
                     <div class="col-md-3 col-xs-12 col-sm-4">
