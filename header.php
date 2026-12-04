@@ -14,7 +14,10 @@ ob_start('perf_image_filter'); // speed: serves WebP / responsive copies of imag
 $pageTitle = $pageTitle ?? (SITE_NAME . ' – Yoga Classes & Therapy in ' . CITY . ', ' . COUNTRY);
 $pageDesc  = $pageDesc  ?? ('Private, group and corporate yoga classes, yoga therapy, Ayurvedic yoga and meditation in ' . areas_text() . ' with ' . TEACHER_NAME . '.');
 $canonical = url($canonical ?? '');
-$ogImage   = url(ltrim($ogImage ?? DEFAULT_OG_IMAGE, '/'));
+$ogImageRel = ltrim($ogImage ?? DEFAULT_OG_IMAGE, '/');
+$ogImage   = url($ogImageRel);
+$ogImageAlt = $ogImageAlt ?? (SITE_NAME . ' – yoga classes, yoga therapy and meditation in ' . areas_text());
+$ogSize    = @getimagesize(__DIR__ . '/' . $ogImageRel) ?: null;
 $ogType    = $ogType ?? 'website';
 $activeNav = $activeNav ?? '';
 $nav = function ($key) use ($activeNav) { return ''; }; // kept as a hook; returns '' so the menu looks exactly as before
@@ -41,11 +44,17 @@ $nav = function ($key) use ($activeNav) { return ''; }; // kept as a hook; retur
     <meta property="og:description" content="<?= e($pageDesc) ?>">
     <meta property="og:url" content="<?= e($canonical) ?>">
     <meta property="og:image" content="<?= e($ogImage) ?>">
+<?php if ($ogSize): ?>
+    <meta property="og:image:width" content="<?= (int)$ogSize[0] ?>">
+    <meta property="og:image:height" content="<?= (int)$ogSize[1] ?>">
+<?php endif; ?>
+    <meta property="og:image:alt" content="<?= e($ogImageAlt) ?>">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@BrindaTamil">
     <meta name="twitter:title" content="<?= e($pageTitle) ?>">
     <meta name="twitter:description" content="<?= e($pageDesc) ?>">
     <meta name="twitter:image" content="<?= e($ogImage) ?>">
+    <meta name="twitter:image:alt" content="<?= e($ogImageAlt) ?>">
     <!-- favicon (existing file kept in images-new/fevicon/) -->
     <link rel="icon" href="<?= R ?>images-new/fevicon/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="<?= R ?>images-new/fevicon/favicon-32x32.png">
@@ -67,7 +76,7 @@ $nav = function ($key) use ($activeNav) { return ''; }; // kept as a hook; retur
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','<?= e(GA4_ID) ?>');</script>
 <?php endif; ?>
 <?php
-site_schema();
+site_schema(($bodyClass ?? '') === 'home');
 if (!empty($breadcrumbs)) breadcrumb_schema($breadcrumbs);
 if (!empty($extraHead)) echo $extraHead;
 ?>

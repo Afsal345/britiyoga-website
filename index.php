@@ -10,7 +10,7 @@ $bodyClass = 'home'; // enables the home-only rules in css/theme.css
 $homeVideos = [
     ['id' => 'cpomTelJeGg', 'title' => 'Practice and all is coming BRITI YOGA', 'uploadDate' => '2021-07-05T21:09:25+00:00', 'duration' => 'PT2M'],
     ['id' => 'EpviUPokbAw', 'title' => 'Asanas Practice with BRITI YOGA', 'uploadDate' => '2021-07-13T03:21:18+00:00', 'duration' => 'PT7M8S'],
-    ['id' => 'O8Zk0Z9d9jw', 'title' => 'Introduction vedio for BRITI YOGA', 'uploadDate' => '2021-04-22T19:05:41+00:00', 'duration' => 'PT1M42S'],
+    ['id' => 'O8Zk0Z9d9jw', 'title' => 'Introduction video for BRITI YOGA', 'uploadDate' => '2021-04-22T19:05:41+00:00', 'duration' => 'PT1M42S'],
     ['id' => 'R3_MoYne-7M', 'title' => '"Learn to Stretch don\'t Quit"- Yoga Asana after workout', 'uploadDate' => '2020-09-16T19:39:59+00:00', 'duration' => 'PT8M56S'],
 ];
 ob_start();
@@ -144,7 +144,7 @@ include('header.php'); ?>
                     <div class="course-home-list">
                         <img loading="lazy" decoding="async" width="418" height="258" src="images/aspects/1.jpg" class="img-responsive" alt="Yamas – yoga practitioner in a standing balance on the beach">
                         <h3 class="aspect-title">Yamas</h3>
-                        <p class="aspect-para">Yamas are ethical rules in Hinduism and can be thought of as moral imperatives . There are five yamas listed by Patanjali in Yoga Sutra</p>
+                        <p class="aspect-para">The five ethical guidelines for how we treat others and the world around us – Patanjali lists them first in the Yoga Sutras.</p>
                     </div>
                 </div>
                 </div>
@@ -153,7 +153,7 @@ include('header.php'); ?>
                     <div class="course-home-list">
                         <img loading="lazy" decoding="async" width="418" height="258" src="images/aspects/2.jpg" class="img-responsive" alt="Niyamas – woman meditating in a calm home space">
                         <h3 class="aspect-title">Niyamas</h3>
-                        <p class="aspect-para">The second component of Patanjali's Yoga path is niyama, which includes virtuous habits and observances.</p>
+                        <p class="aspect-para">Personal habits and observances – such as cleanliness, contentment and self-study – that shape our inner life.</p>
                     
                     </div>
                 </div>
@@ -163,7 +163,7 @@ include('header.php'); ?>
                     <div class="course-home-list">
                         <img loading="lazy" decoding="async" width="418" height="258" src="images/aspects/3.jpg" class="img-responsive" alt="Asana – yoga practitioner in a bridge-style pose">
                         <h3 class="aspect-title">Asana</h3>
-                        <p class="aspect-para">Asana is a posture that one can hold for a period of time, staying relaxed, steady, comfortable and motionless.</p>
+                        <p class="aspect-para">The physical postures of yoga, held with steady breath so the body feels strong, stable and at ease.</p>
                     </div>
                 </div>
             </div>
@@ -172,7 +172,7 @@ include('header.php'); ?>
                     <div class="course-home-list">
                         <img loading="lazy" decoding="async" width="418" height="258" src="images/aspects/5.jpg" class="img-responsive" alt="Pranayama – woman practising alternate nostril breathing outdoors">
                         <h3 class="aspect-title">Pranayama</h3>
-                        <p class="aspect-para">Pranayama is the control of the breath, from the Sanskrit praṇa  and ayama (restraint).</p>
+                        <p class="aspect-para">Breathing practices that steady the mind. The word joins prana (life energy) and ayama (extension or restraint).</p>
                     </div>
                 </div>
             </div>
@@ -181,7 +181,7 @@ include('header.php'); ?>
                     <div class="course-home-list">
                         <img loading="lazy" decoding="async" style="width:100%" src="images/aspects/4.jpg" width="418" height="258" class="img-responsive" alt="Pratyahara – hands resting in a meditation mudra">
                         <h3 class="aspect-title">Pratyahara</h3>
-                        <p class="aspect-para"> Pratyahara is drawing within one's awareness. It is a process of retracting the sensory experience from external objects.</p>
+                        <p class="aspect-para"> Turning attention inward by softening the pull of outside noise and sensations, so the mind can settle.</p>
                     </div>
                 </div>
             </div>
@@ -190,7 +190,7 @@ include('header.php'); ?>
                     <div class="course-home-list">
                         <img loading="lazy" decoding="async" style="width:100%" src="images/aspects/6.jpg" width="418" height="258" class="img-responsive" alt="Dharana – group practising seated yoga together">
                         <h3 class="aspect-title">Dharana</h3>
-                        <p class="aspect-para">Dharana, as the sixth limb of yoga, is holding one's mind onto a particular inner state, subject or topic of one's mind.</p>
+                        <p class="aspect-para">Concentration: resting the mind on one point – the breath, a sound or an image – and keeping it there.</p>
                     
                     </div>
                 </div>
@@ -200,7 +200,7 @@ include('header.php'); ?>
                         <div class="course-home-list">
                             <img loading="lazy" decoding="async" style="width:100%" src="images/aspects/7.jpg" width="418" height="258" class="img-responsive" alt="Dhyana – woman meditating with eyes closed">
                             <h3 class="aspect-title">Dhyana</h3>
-                            <p class="aspect-para">Dhyana is contemplating, reflecting on whatever Dharana has focused on.Dhyana is its contemplation.</p>
+                            <p class="aspect-para">Meditation: when focus on a single point flows without effort and becomes steady, open awareness.</p>
                         
                         </div>
                     </div>
@@ -210,7 +210,7 @@ include('header.php'); ?>
                             <div class="course-home-list">
                                 <img loading="lazy" decoding="async" style="width:100%" src="images/aspects/8.jpg" width="418" height="258" class="img-responsive" alt="Samadhi – students resting in a seated forward bend">
                                 <h3 class="aspect-title">Samadhi</h3>
-                                <p class="aspect-para">Samadhi literally means "putting together, joining, combining with, union, harmonious whole, trance"</p>
+                                <p class="aspect-para">The final limb – a state of complete absorption and inner stillness, often described as union with what we focus on.</p>
                             
                             </div>
                         </div>
@@ -341,7 +341,7 @@ $homeFaqs = [
                 
                     <div class=" text-center">
 
-                        <h2 class="title-large testmnil-titl black-text">Our Gallery</h2>
+                        <h3 class="title-large testmnil-titl black-text">Our Gallery</h3>
                         <div class="clearfix"></div>
                        <p class="bl-pera  text-center grey-text text-extra-small">Classes, workshops and community yoga events with Briti Yoga. <a href="gallery.php">See the full gallery</a>.</p>
                     </div>
@@ -381,9 +381,9 @@ $homeFaqs = [
             <div class="item">
                 <div class="col-md-12 col-sm-12 testimonial-style2 text-center wow fadeIn margin-five ">
                     <div class="col-md-12">
-                        <span class="title-large testmnil-titl white-text font-weight-400">
+                        <h3 class="title-large testmnil-titl white-text font-weight-400">
                            Testimonials
-                        </span>
+                        </h3>
                     <p class="center-col width-80 xs-width-100">
                         
                         I am blessed to have Mrs.Brinda as my Teacher who continues to guide me on my journey to good health and overall well-being.
@@ -496,7 +496,7 @@ $homeFaqs = [
             <div class="col-md-12">
                 <form id="newsletter" action="newsletter.php" method="post">
   <div class="container">
-    <h2 class=" subhead text-center"> <b>Subscribe To Our Newsletter</b></h2>
+    <h3 class=" subhead text-center"> <b>Subscribe To Our Newsletter</b></h3>
     <p class="subhead1 text-center">Get updates on new classes, workshops and blog articles</p>
 <?php $nl = $_GET['newsletter'] ?? ''; if ($nl === 'ok'): ?>
     <p class="form-msg ok text-center" role="status">Thank you for subscribing! We will be in touch.</p>

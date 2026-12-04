@@ -112,7 +112,7 @@ include('header.php'); ?>
 Please consult a doctor before taking these classes. Yoga, Ayurvedic Yoga and Healing are not a replacement but one of the tools to lead a healthy life.
 <br>
                     </p>
-                   <div><p class="find-out"> Find out what moves you.</p> <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> CLICK HERE FOR A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a></div>
+                   <div><p class="find-out"> Find out what moves you.</p> <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> BOOK A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a></div>
 
                         </div>
                         <!--welcm-text-strip-->

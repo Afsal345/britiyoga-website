@@ -13,6 +13,8 @@ RewriteBase /
 # --- 1. Force https://www. (skipped on localhost so local testing still works) ---
 # If the site sits behind Cloudflare or another proxy and you get a redirect loop,
 # replace the %{HTTPS} line with:  RewriteCond %{HTTP:X-Forwarded-Proto} !https [OR]
+# never redirect the certificate-validation paths (cPanel AutoSSL / Let's Encrypt must reach them on the host being validated)
+RewriteCond %{REQUEST_URI} !^/\.well-known/(acme-challenge|pki-validation|cpanel-dcv)/ [NC]
 RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} !^www\. [NC]

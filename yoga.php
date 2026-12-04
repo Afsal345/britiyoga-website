@@ -76,15 +76,15 @@ include('header.php'); ?>
                         <p class="text-justify wel-pera">
                             Yoga is derived from the Sanskrit word ‘Yuj’ which means to join together or unite. It is a 5000- year- old Indian philosophy on the mind and body practice that combines physical postures, breathing techniques and meditation to enhance physical, emotional, and mental well-being.
                             It is for every age, body type and fitness level.
-                            The building blocks of yoga are called poses or postures (asanas) –special exercises, when combined with breathing techniques and meditation practices help you:
+                            The building blocks of yoga are called poses or postures (asanas) –special exercises, when combined with breathing techniques and meditation practices may help you:
                             
                         </p>
                         <ul class="list-unstyled health-list"> <li><i class="fa fa-angle-right"></i> Improve your posture</li>
                             <li><i class="fa fa-angle-right"></i>  Strengthen your back, joints, and muscles</li>
                             <li><i class="fa fa-angle-right"></i>  Maintain balance</li>
-                            <li><i class="fa fa-angle-right"></i>  Relieve depression </li>
-                            <li><i class="fa fa-angle-right"></i>  Restore and rejuvenate</li>
-                            <li><i class="fa fa-angle-right"></i>  Stay healthy and mentally alert</li>
+                            <li><i class="fa fa-angle-right"></i>  Support your mood and emotional balance</li>
+                            <li><i class="fa fa-angle-right"></i>  Feel restored and refreshed</li>
+                            <li><i class="fa fa-angle-right"></i>  Stay active and mentally alert</li>
                             </ul>
                         <p class="text-justify wel-pera">
                             Breathing and Meditation are an essential part of Yoga. Breathing helps you reduce stress levels, relax the nervous system and keep the mind calm and focused. 
@@ -104,7 +104,7 @@ include('header.php'); ?>
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading active-accordion">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link1"><h4 class="panel-title">Kaya Yoga – Beginner & Advanced<span class="pull-right white-text"><i class="fa fa-minus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link1"><h3 class="panel-title">Kaya Yoga – Beginner & Advanced<span class="pull-right white-text"><i class="fa fa-minus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link1" class="panel-collapse collapse in">
                                 <div class="panel-body">
@@ -119,20 +119,19 @@ include('header.php'); ?>
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link2"><h4 class="panel-title">Vinyasa Yoga – Beginner & Advanced <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link2"><h3 class="panel-title">Vinyasa Yoga – Beginner & Advanced <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link2" class="panel-collapse collapse">
                                 <div class="panel-body">
                                     
-                                    ‘Vinyasa’ is derived from the Sanskrit term ‘vi’, which means ‘in a special way’ and ‘nyasa’, which means ‘to place’. The earliest reference to Vinyasa dates back to the Vedas where it was defined as a step-by-step process to make something sacred. The techniques of Vinyasa apply yoga to all the body rhythms and life sequences to enable the transformational pathways. It strings postures together and makes you move from one to another using breath and hence is also called Flow Yoga. Combining asanas, core exercises, backbends, arm balance and head, shoulder,   and hand stands, it helps you:
+                                    ‘Vinyasa’ is derived from the Sanskrit term ‘vi’, which means ‘in a special way’ and ‘nyasa’, which means ‘to place’. The earliest reference to Vinyasa dates back to the Vedas where it was defined as a step-by-step process to make something sacred. The techniques of Vinyasa apply yoga to all the body rhythms and life sequences to enable the transformational pathways. It strings postures together and makes you move from one to another using breath and hence is also called Flow Yoga. Combining asanas, core exercises, backbends, arm balance and head, shoulder,   and hand stands, it may help you:
                                 <br>
-                                    <p> <i class="fa fa-arrow-right"></i> Builds strength</p>
-                                        <p> <i class="fa fa-arrow-right"></i> Create strength and flexibility</p>
-                                            <p> <i class="fa fa-arrow-right"></i> Detox your body and helps in calorie burn</p>
+                                    <p> <i class="fa fa-arrow-right"></i> Build strength and flexibility</p>
+                                            <p> <i class="fa fa-arrow-right"></i> Build heat and burn calories</p>
                                                 <p> <i class="fa fa-arrow-right"></i> Breathe properly</p>
-                                                    <p> <i class="fa fa-arrow-right"></i> Make you mentally agile</p>
-                                                        <p> <i class="fa fa-arrow-right"></i> Reduces stress and headaches</p>
-                                                            <p> <i class="fa fa-arrow-right"></i> Improves cardiovascular health</p>
+                                                    <p> <i class="fa fa-arrow-right"></i> Feel mentally agile</p>
+                                                        <p> <i class="fa fa-arrow-right"></i> Ease everyday stress and tension</p>
+                                                            <p> <i class="fa fa-arrow-right"></i> Raise your heart rate and support general fitness</p>
                                           
                                 
                                 </div>
@@ -142,17 +141,17 @@ include('header.php'); ?>
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link3"><h4 class="panel-title">Kriya Yoga – Beginner & Advanced<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link3"><h3 class="panel-title">Kriya Yoga – Beginner & Advanced<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link3" class="panel-collapse collapse">
 
                                 <div class="panel-body">
                                     
 ‘Kriya’ means action or effort in Sanskrit. It is an ancient meditation technique of energy and breath control or pranayama. It focuses on the relationship between breath and mind and their reciprocal relationship. Say, you are suffering from a physical ailment- you take away the energy to create stress. 
-Kriya helps you handle this by utilizing breathing techniques and mind control to create the energy to heal yourself. With Kriya Yoga the immediate benefits include:
+Kriya helps you handle this by utilizing breathing techniques and mind control to build calm, steady energy. With Kriya Yoga the benefits people often notice include:
 
-                                    <p> <i class="fa fa-arrow-right"></i>	Healthy blood circulation </p>
-                                    <p> <i class="fa fa-arrow-right"></i>	Removal of toxins from the body</p>
+                                    <p> <i class="fa fa-arrow-right"></i>	Gentle support for circulation </p>
+                                    <p> <i class="fa fa-arrow-right"></i>	A feeling of lightness and ease in the body</p>
                                     <p> <i class="fa fa-arrow-right"></i>	Practiced with extreme discipline and commitment, this form of Yoga is said to help you achieve inner calm. </p>
                                     
 
@@ -161,7 +160,7 @@ Kriya helps you handle this by utilizing breathing techniques and mind control t
                         </div>
                         <!-- <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link4"><h4 class="panel-title">Advantage- Briti<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link4"><h3 class="panel-title">Advantage- Briti<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link4" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -200,7 +199,7 @@ Kriya helps you handle this by utilizing breathing techniques and mind control t
 Please consult a doctor before taking these classes. Yoga, Ayurvedic Yoga and Healing are not a replacement but one of the tools to lead a healthy life.
 <br>
                     </p>
-                   <div><p class="find-out"> Find out what moves you.</p> <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> CLICK HERE FOR A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a></div>
+                   <div><p class="find-out"> Find out what moves you.</p> <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> BOOK A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a></div>
 
                         </div>
                         <!--welcm-text-strip-->

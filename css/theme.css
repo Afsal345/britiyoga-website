@@ -79,12 +79,35 @@ a.logo-light img, a.logo-dark img { max-height: 50px; width: auto; height: auto;
 }
 
 /* ---------- shared buttons ---------- */
-a.contact-icon, .icon-btn.contact-icon, .contact-icon-banner {
+a.contact-icon, .icon-btn.contact-icon {
     background: var(--by-green) !important; color: #fff !important; border-radius: 30px !important;
     border: 0; transition: background .2s, transform .2s, box-shadow .2s;
 }
-a.contact-icon:hover, .contact-icon-banner:hover { background: var(--by-green-hover) !important; color: #fff !important; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(47, 125, 58, .3); }
-.contact-icon-banner { display: inline-block; padding: 12px 28px; font-weight: 500; letter-spacing: .3px; }
+a.contact-icon:hover { background: var(--by-green-hover) !important; color: #fff !important; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(47, 125, 58, .3); }
+
+/* Home hero slider "Contact" pills only (class contact-icon-banner).
+   Logo red #E5201E with white text (~4.6:1). Shape, size, font and padding unchanged.
+   Other site buttons (nav Contact, Book a demo, Read More, form submit, etc.) stay green. */
+.contact-icon-banner {
+    background: #E5201E !important; color: #fff !important; border-radius: 30px !important;
+    border: 0; transition: background .2s, transform .2s, box-shadow .2s;
+    display: inline-block; padding: 12px 28px; font-weight: 500; letter-spacing: .3px;
+}
+.contact-icon-banner:hover,
+.contact-icon-banner:focus,
+.contact-icon-banner:active {
+    background: #C41A18 !important; color: #fff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(196, 26, 24, .35);
+}
+.contact-icon-banner:focus,
+.contact-icon-banner:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+.contact-icon-banner:focus:not(:focus-visible) {
+    outline: none;
+}
 
 /* ---------- [home] hero slider ---------- */
 body.home .section-banner .slide { position: relative; }
@@ -107,11 +130,14 @@ body.home .slider-nav .active { background: var(--by-leaf) !important; width: 24
 
 /* ---------- [home] section headings: forest title + small leaf divider ---------- */
 body.home h2.testmnil-titl.black-text,
+body.home h3.testmnil-titl.black-text,
 body.home .home-blog-section h2.testmnil-titl,
 body.home .gallery h2.testmnil-titl,
+body.home .gallery h3.testmnil-titl,
 body.home .video h2.testmnil-titl,
 body.home .clients-logo h2.testmnil-titl { color: var(--by-forest) !important; margin-bottom: 12px; }
-body.home h2.testmnil-titl.black-text:after {
+body.home h2.testmnil-titl.black-text:after,
+body.home h3.testmnil-titl.black-text:after {
     content: ""; display: block; width: 120px; height: 16px; margin: 14px auto 0; background: var(--by-leaf-svg) center / contain no-repeat;
 }
 body.home main .bl-pera.grey-text.text-center { color: var(--by-text) !important; font-size: 15px !important; line-height: 1.6; max-width: 720px; margin: 0 auto 10px; }
@@ -257,6 +283,11 @@ body.home .testimonial-section {
     background-size: cover !important; padding-top: 30px;
 }
 body.home .testimonial-section .testmnil-titl { color: var(--by-text-dark) !important; }
+/* First-slide heading is an h3; keep it visually identical to the span headings on the other slides. */
+body.home .testimonial-section h3.testmnil-titl { display: inline; letter-spacing: inherit; }
+@media (min-width: 921px) {
+    body.home .testimonial-section h3.testmnil-titl { text-transform: none; }
+}
 body.home .testimonial-section .testmnil-titl:after { content: ""; display: block; width: 120px; height: 16px; margin: 12px auto 0; background: var(--by-leaf-svg) center / contain no-repeat; }
 body.home .testimonial-style2 p { color: var(--by-text-dark) !important; line-height: 1.75 !important; }
 body.home .testimonial-style2 p:before { content: "\201C"; display: block; font-family: Georgia, serif; font-size: 70px; line-height: .6; color: var(--by-green); margin: 18px 0 10px; }
@@ -846,3 +877,27 @@ body.home .subscription .subscribe-btn { padding: 0 26px; width: auto; }
 @media (max-width: 767px) { .sound-photo { float: none; width: 100%; max-width: 420px; margin: 4px auto 20px; } }
 /* Gallery page: on phones the columns were flex items with no width, so they shrank to the photo's own shape (tall photos, and gallery/2.jpg, came out narrower than the others) */
 @media (max-width: 767px) { .lightbox-gallery > .no-padding { width: 100%; } }
+
+/* ---------- §22 tap targets (>= 24 px hit area, layout unchanged) ----------
+   Padding adds height; an equal negative margin gives it back, so spacing stays the same. */
+.briti-breadcrumb a, .toc a, .page-eyebrow a, .post-meta a, .home-faq-phone, .home-faq-more a, .legal-content li a, .footer-contact li a {
+    display: inline-block; padding-top: 3px; padding-bottom: 3px; margin-top: -3px; margin-bottom: -3px;
+}
+.blog-card .read-more, a.read-more { position: relative; }
+.blog-card .read-more:after, a.read-more:after { content: ""; position: absolute; left: 0; right: 0; top: -4px; bottom: -4px; }   /* bigger hit area, no layout change */
+.top-bar .sc-icon a { display: inline-block; padding: 7px; margin: -7px; line-height: 1; }
+.top-bar .sc-text a { display: inline-block; padding-top: 4px; padding-bottom: 4px; margin-top: -4px; margin-bottom: -4px; }
+/* footer menus: taller links, smaller gap between rows (same row pitch as before) */
+.footer-first .footer-list-menu li { margin-bottom: 6.35px; }
+.footer-first .footer-list-menu li a { padding: 3px 0 !important; }
+@media (min-width: 992px) and (max-width: 1199px) { .footer-first .footer-list-menu li:last-child { margin-bottom: 0.7px; } }
+@media (min-width: 1200px) and (max-width: 1279px) { .footer-first .footer-list-menu li:last-child { margin-bottom: 4px; } }
+@media (max-width: 767px) { .footer-first .footer-list-menu li { margin-bottom: 5.35px; } }
+@media (max-width: 480px) { .footer-first .footer-list-menu li:last-child { margin-bottom: 1.6px; } }
+/* home hero dots: larger invisible hit area around the 10 px dots */
+body.home .slider-nav a { position: relative; }
+body.home .slider-nav a:after { content: ""; position: absolute; top: -10px; bottom: -10px; left: -4px; right: -4px; }
+/* heading level fix: accordion titles are h3 now; keep the old h4 look */
+.panel-title { letter-spacing: normal; }
+/* blog sidebar block titles are h3 now (they sit beside the article, not inside its H2 outline) */
+.post-sidebar .sidebar-box h3 { color: var(--by-forest); font-size: 15px; font-weight: 400; line-height: 30px; letter-spacing: 1px; margin: 0 0 12px; text-transform: uppercase; }

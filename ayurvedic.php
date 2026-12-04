@@ -90,18 +90,18 @@ Ayurvedic Yoga is about adjustments to the Doshas and building a supportive Yoga
                             
 
                        <p class="text-justify wel-pera">
-                        Panchakarma in Sanskrit means ‘five actions’ which are treatments to purify the body. Panchakarma includes five natural methods of purgation or elimination, to detoxify the body while balancing the three doshas: Vata, Pitta and Kapha. It is a seasonal treatment for maintaining mental and physical hygiene and balance, and is known for its proven preventive, curative and rejuvenation action. 
-                        Panchakarma with yoga practice helps in healing and regeneration and goes a long way in promoting and perpetuating health and well-being.
+                        Panchakarma in Sanskrit means ‘five actions’ which are treatments to purify the body. Panchakarma includes five natural methods of purgation or elimination, traditionally aimed at cleansing the body while balancing the three doshas: Vata, Pitta and Kapha. It is a seasonal treatment for maintaining mental and physical hygiene and balance, and is traditionally described in Ayurveda as supporting prevention and rejuvenation. 
+                        Panchakarma combined with yoga practice is traditionally used to support well-being and a sense of renewal.
                         </p>
                         <h3 class="find-out find-out-h3">Benefits of Panchakarma Yoga Therapy</h3>
                       	
                         
                         <ul class="list-unstyled health-list"> 
-                            <li><i class="fa fa-angle-right"></i> 	Detoxifies your body to restore your constitutional balance.</li>
-                            <li><i class="fa fa-angle-right"></i>  Reduces stress and improves mental strength.</li>
-                            <li><i class="fa fa-angle-right"></i> Strengthens your immune system.</li>
-                            <li><i class="fa fa-angle-right"></i> 	Reduces your dependence on medication.</li>
-                            <li><i class="fa fa-angle-right"></i>  Enhances your lifestyle and helps you achieve your health and wellness goals.</li>
+                            <li><i class="fa fa-angle-right"></i> 	Traditionally used to support your constitutional balance.</li>
+                            <li><i class="fa fa-angle-right"></i>  May help reduce stress and support mental strength.</li>
+                            <li><i class="fa fa-angle-right"></i> Supports overall well-being and resilience.</li>
+                            <li><i class="fa fa-angle-right"></i> 	Works alongside, and never instead of, your doctor’s care.</li>
+                            <li><i class="fa fa-angle-right"></i>  Supports your lifestyle and your health and wellness goals.</li>
                             
                             </ul>
                             <h3 class="find-out find-out-h3">Ayurvedic Yoga - The Briti Way</h3>  
@@ -123,7 +123,7 @@ Ayurvedic Yoga is about adjustments to the Doshas and building a supportive Yoga
 Please consult a doctor before taking these classes. Yoga, Ayurvedic Yoga and Healing are not a replacement but one of the tools to lead a healthy life.
 <br>
                     </p>
-                   <div><p class="find-out"> Find out what moves you.</p> <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> CLICK HERE FOR A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a></div>
+                   <div><p class="find-out"> Find out what moves you.</p> <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> BOOK A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a></div>
 
                         </div>
                         <!--welcm-text-strip-->

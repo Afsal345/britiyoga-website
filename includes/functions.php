@@ -57,14 +57,12 @@ function json_ld(array $data) {
 }
 
 /** Site-wide LocalBusiness + Person graph */
-function site_schema() {
+function site_schema($withWebSite = false) {
     $address = ['@type' => 'PostalAddress', 'addressLocality' => CITY, 'addressRegion' => REGION, 'addressCountry' => COUNTRY_CODE];
     if (STREET_ADDRESS !== '') $address['streetAddress'] = STREET_ADDRESS;
     if (POSTAL_CODE !== '')    $address['postalCode'] = POSTAL_CODE;
     $areas = array_map(function ($c) { return ['@type' => 'City', 'name' => $c]; }, SERVICE_AREAS);
-    json_ld([
-        '@context' => 'https://schema.org',
-        '@graph' => [
+    $graph = [
             [
                 '@type' => ['HealthAndBeautyBusiness', 'SportsActivityLocation'],
                 '@id' => url('#business'),
@@ -91,8 +89,19 @@ function site_schema() {
                 'knowsAbout' => ['Yoga', 'Yoga therapy', 'Ayurvedic yoga', 'Meditation', 'Pranayama', 'Pranic healing', 'Sound healing'],
                 'sameAs' => [SOCIAL['instagram'], SOCIAL['youtube'], SOCIAL['twitter']],
             ],
-        ],
-    ]);
+    ];
+    // WebSite node (home page only): tells Google the site name
+    if ($withWebSite) {
+        $graph[] = [
+            '@type' => 'WebSite',
+            '@id' => url('#website'),
+            'url' => url(),
+            'name' => SITE_NAME,
+            'inLanguage' => 'en-AE',
+            'publisher' => ['@id' => url('#business')],
+        ];
+    }
+    json_ld(['@context' => 'https://schema.org', '@graph' => $graph]);
 }
 
 /** BreadcrumbList; $items = [['Name','path'], ...] (Home is added automatically) */
@@ -291,6 +300,7 @@ function video_schema(array $videos) {
             'uploadDate' => $v['uploadDate'],
             'contentUrl' => 'https://www.youtube.com/watch?v=' . $id,
             'embedUrl' => 'https://www.youtube-nocookie.com/embed/' . $id,
+            'description' => $v['description'] ?? ('Video from the Briti Yoga YouTube channel: ' . $v['title'] . '.'),
         ];
         if (!empty($v['duration'])) $obj['duration'] = $v['duration'];
         $items[] = $obj;

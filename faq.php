@@ -69,13 +69,14 @@ include('header.php'); ?>
                             </p>
                             
                     
+                    <h2 class="sr-only">Frequently asked questions</h2>
                     <div class="panel-group accordion-style1 margin-three" id="accordion-one">
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading active-accordion">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link1"><h4 class="panel-title">Is Yoga right for all bodies and age-groups?
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link1"><h3 class="panel-title">Is Yoga right for all bodies and age-groups?
                         
-                                    <span class="pull-right white-text"><i class="fa fa-minus white-text"></i></span></h4></a>
+                                    <span class="pull-right white-text"><i class="fa fa-minus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link1" class="panel-collapse collapse in">
                                 <div class="panel-body">
@@ -87,7 +88,7 @@ include('header.php'); ?>
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link2"><h4 class="panel-title">I'm not flexible - can I do yoga? <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link2"><h3 class="panel-title">I'm not flexible - can I do yoga? <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link2" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -101,7 +102,7 @@ include('header.php'); ?>
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link3"><h4 class="panel-title">I'm not fit - can I do yoga?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link3"><h3 class="panel-title">I'm not fit - can I do yoga?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link3" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -114,7 +115,7 @@ Yoga benefits everyone and can help you gain physical confidence and overall wel
                         
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link4"><h4 class="panel-title">How is yoga different from stretching, or other kinds of fitness?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link4"><h3 class="panel-title">How is yoga different from stretching, or other kinds of fitness?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link4" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -127,7 +128,7 @@ Yoga benefits everyone and can help you gain physical confidence and overall wel
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link5"><h4 class="panel-title">How should I prepare for a session?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link5"><h3 class="panel-title">How should I prepare for a session?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link5" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -141,7 +142,7 @@ Yoga benefits everyone and can help you gain physical confidence and overall wel
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link6"><h4 class="panel-title">Why do I need to book a block of classes?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link6"><h3 class="panel-title">Why do I need to book a block of classes?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link6" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -156,7 +157,7 @@ Yoga benefits everyone and can help you gain physical confidence and overall wel
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link7"><h4 class="panel-title"> What is the class etiquette expected from me?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link7"><h3 class="panel-title"> What is the class etiquette expected from me?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link7" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -176,7 +177,7 @@ Yoga benefits everyone and can help you gain physical confidence and overall wel
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link8"><h4 class="panel-title">What should I wear?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link8"><h3 class="panel-title">What should I wear?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link8" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -190,7 +191,7 @@ Wear comfortable clothes that you can easily move and stretch in. It's good to h
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link9"><h4 class="panel-title">Do I need a yoga mat?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link9"><h3 class="panel-title">Do I need a yoga mat?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link9" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -204,7 +205,7 @@ Wear comfortable clothes that you can easily move and stretch in. It's good to h
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link10"><h4 class="panel-title">When should I eat before a class?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link10"><h3 class="panel-title">When should I eat before a class?<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link10" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -218,7 +219,7 @@ Wear comfortable clothes that you can easily move and stretch in. It's good to h
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link11"><h4 class="panel-title">How do I pay for classes? <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link11"><h3 class="panel-title">How do I pay for classes? <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link11" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -237,7 +238,7 @@ Wear comfortable clothes that you can easily move and stretch in. It's good to h
 
 
 
-                    <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> CLICK HERE FOR A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a>
+                    <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> BOOK A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a>
 
                         </div>
                         <!--welcm-text-strip-->

@@ -128,7 +128,7 @@ $.fn.sliderUi = function(options) {
 
       for(var i = 0; slideLen > i; i++) {
         var act = (current === i) ? 'active' : '';
-          links.push('<a class="'+ act +'" data-id="'+ i +'"></a>');
+          links.push('<a href="#" role="button" aria-label="Show slide '+ (i + 1) +'" class="'+ act +'" data-id="'+ i +'"></a>');
       }
       controlPanel.get(0).innerHTML = links.join('');
 

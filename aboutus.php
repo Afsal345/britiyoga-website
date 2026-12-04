@@ -67,7 +67,7 @@ include('header.php'); ?>
                         </p>
                         <p class="text-justify wel-pera">
                            I have pursued my Masters in Yoga at Swami Vivekananda Yoga Anusandhana Samsthana (S-VYASA), Bangalore, India.
-I was also certified in Advance Pranic Healing  by the World Pranic Healing Foundation Inc., Manila, Philippines </p>
+I was also certified in Advanced Pranic Healing by the World Pranic Healing Foundation Inc., Manila, Philippines.</p>
                 
                     <p class="text-justify wel-pera">
                         I call myself a forever student and continue to seek, learn and absorb the all -encompassing aspects of Yoga, meditation, and healing. 
@@ -87,7 +87,7 @@ I was also certified in Advance Pranic Healing  by the World Pranic Healing Foun
                         Feel free to connect with me and I will be glad to help you focus and work towards a healthy and balanced life. 
                     </p>
                     
-                      <p>The best way to do this is to say hello! To me on</p>
+                      <p>The best way to do this is to say hello! Find me on:</p>
                     <ul class="about-social">
                         <li><a href="https://www.facebook.com/brinda.tamilarasan" target="_blank" rel="noopener" aria-label="Brinda Tamilarasan on Facebook" title="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
                         <li><a href="https://www.instagram.com/britiyoga/" target="_blank" rel="noopener" aria-label="Briti Yoga on Instagram" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
@@ -104,7 +104,7 @@ Brinda Tamilarasan
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading active-accordion">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link1"><h4 class="panel-title">My Vision<span class="pull-right white-text"><i class="fa fa-minus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link1"><h3 class="panel-title">My Vision<span class="pull-right white-text"><i class="fa fa-minus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link1" class="panel-collapse collapse in">
                                 <div class="panel-body">
@@ -116,7 +116,7 @@ Brinda Tamilarasan
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link2"><h4 class="panel-title">My Mission <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link2"><h3 class="panel-title">My Mission <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link2" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -131,7 +131,7 @@ Brinda Tamilarasan
                         <!-- accordion item -->
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link3"><h4 class="panel-title">My Promise<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link3"><h3 class="panel-title">My Promise<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link3" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -145,12 +145,12 @@ Brinda Tamilarasan
                         </div>
                         <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link4"><h4 class="panel-title">Advantage- Briti<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link4"><h3 class="panel-title">Advantage- Briti<span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link4" class="panel-collapse collapse">
                                 <div class="panel-body">
                                     <p> <i class="fa fa-arrow-right"></i>
-                                    Have you tried a plank anytime? Then you have surely done Yoga. Today it has become a part of a traditional workout, endorsed by fitness coaches to gym trainers and professional sportspeople across the world. A proven potent form, yoga impacts the mind and body focus and improves breathing even as it complements everything from athletic activities to calisthenics.
+                                    Have you tried a plank anytime? Then you have surely done Yoga. Today it has become a part of a traditional workout, endorsed by fitness coaches to gym trainers and professional sportspeople across the world. Yoga is widely practised for its effects on body and mind; it can support focus and breathing and complements everything from athletic activities to calisthenics.
                                     </p>
                                     <p> <i class="fa fa-arrow-right"></i>
                                         A consistent practice offers all kinds of mental, physical and health benefits and enhances the quality of your life.
@@ -180,7 +180,7 @@ Brinda Tamilarasan
                         </div>
                          <div class="panel panel-default">
                             <div class="panel-heading">
-                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link5"><h4 class="panel-title">CERTIFICATES <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h4></a>
+                                <a data-toggle="collapse" data-parent="#accordion-one" href="#accordion-one-link5"><h3 class="panel-title">CERTIFICATES <span class="pull-right white-text"><i class="fa fa-plus white-text"></i></span></h3></a>
                             </div>
                             <div id="accordion-one-link5" class="panel-collapse collapse">
                                 <div class="panel-body">
@@ -287,7 +287,7 @@ Brinda Tamilarasan
                         <!-- end accordion item -->
                     </div>
 
-                    <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> CLICK HERE FOR A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a>
+                    <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> BOOK A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a>
 
                         </div>
                         <!--welcm-text-strip-->

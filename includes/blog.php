@@ -83,7 +83,7 @@ function blog_card($p, $headingTag = 'h3', $lazy = true) {
         <span class="blog-meta"><span class="blog-cat"><?= e($p['category']) ?></span> &middot; <time datetime="<?= e($p['date']) ?>"><?= e(blog_date($p['date'])) ?></time> &middot; <?= (int)$p['reading_time'] ?> min read</span>
         <<?= $headingTag ?>><a href="<?= $link ?>"><?= e($p['title']) ?></a></<?= $headingTag ?>>
         <p><?= e($p['excerpt']) ?></p>
-        <a class="read-more" href="<?= $link ?>" aria-label="Read more: <?= e($p['title']) ?>">Read more <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+        <a class="read-more" href="<?= $link ?>">Read more<span class="sr-only"> about <?= e($p['title']) ?></span> <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
     </div>
 </article>
 <?php

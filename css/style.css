@@ -550,9 +550,17 @@ span.sc-icon {
     background: url(../images/testimonial-bg.jpg) no-repeat center center;
     background-size: cover;
 }
-h2.subhead.text-center {
+h2.subhead.text-center,
+h3.subhead.text-center {
     text-transform: capitalize;
     margin-bottom: 10px;
+}
+/* Newsletter heading is now an h3; match the previous h2 typography so size/weight/leading stay the same. */
+h3.subhead {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: inherit;
+    line-height: 30px;
 }
 .subscribe-btn {
     background-color: #fc0308;

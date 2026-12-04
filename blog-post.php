@@ -14,6 +14,7 @@ $pageTitle = $post['meta_title'];
 $pageDesc  = $post['meta_desc'];
 $canonical = blog_path($post['slug']);
 $ogImage   = $post['image'];
+$ogImageAlt = $post['image_alt'];
 $ogType    = 'article';
 $activeNav = 'blog';
 $breadcrumbs = [['Blog', 'blog.php'], [$post['title'], blog_path($post['slug'])]];
@@ -26,15 +27,15 @@ json_ld([
     'headline' => $post['title'],
     'description' => $post['meta_desc'],
     'image' => [url($post['image'])],
-    'datePublished' => $post['date'],
-    'dateModified' => $post['updated'] ?? $post['date'],
+    'datePublished' => $post['date'] . 'T09:00:00+04:00',
+    'dateModified' => ($post['updated'] ?? $post['date']) . 'T09:00:00+04:00',
     'wordCount' => $post['words'],
     'articleSection' => $post['category'],
     'inLanguage' => 'en',
     'author' => ['@type' => 'Person', '@id' => url('#brinda'), 'name' => TEACHER_NAME, 'url' => url('aboutus.php')],
-    'publisher' => ['@type' => 'Organization', 'name' => SITE_NAME, 'logo' => ['@type' => 'ImageObject', 'url' => url('images-new/logo1.jpg')]],
+    'publisher' => ['@type' => 'Organization', 'name' => SITE_NAME, 'url' => url(), 'logo' => ['@type' => 'ImageObject', 'url' => url('images-new/logo1.jpg')]],
 ]);
-echo '<meta property="article:published_time" content="' . e($post['date']) . '">' . "\n";
+echo '<meta property="article:published_time" content="' . e($post['date']) . 'T09:00:00+04:00">' . "\n";
 echo '<meta property="article:section" content="' . e($post['category']) . '">' . "\n";
 $extraHead = ob_get_clean();
 
@@ -107,7 +108,7 @@ include 'header.php';
 
                 <aside class="col-md-4 col-sm-12 post-sidebar" style="padding-top:30px;">
                     <div class="sidebar-box">
-                        <h2>Latest articles</h2>
+                        <h3>Latest articles</h3>
                         <ul>
 <?php foreach (array_slice(blog_posts(), 0, 5) as $p): if ($p['slug'] === $post['slug']) continue; ?>
                             <li><a href="<?= e(blog_link($p['slug'])) ?>"><?= e($p['title']) ?></a></li>
@@ -115,7 +116,7 @@ include 'header.php';
                         </ul>
                     </div>
                     <div class="sidebar-box">
-                        <h2>Our services</h2>
+                        <h3>Our services</h3>
                         <ul>
                             <li><a href="<?= R ?>classes.php">Private, group &amp; corporate classes</a></li>
                             <li><a href="<?= R ?>therapy.php">Yoga therapy &amp; healing</a></li>
@@ -125,7 +126,7 @@ include 'header.php';
                         </ul>
                     </div>
                     <div class="sidebar-box">
-                        <h2>Categories</h2>
+                        <h3>Categories</h3>
                         <ul>
 <?php foreach (blog_categories() as $cs => $cn): ?>
                             <li><a href="<?= R ?>blog.php?category=<?= e($cs) ?>"><?= e($cn) ?></a></li>

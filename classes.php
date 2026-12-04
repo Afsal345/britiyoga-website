@@ -184,7 +184,7 @@ Combine the benefits of an incredible venue, a well-planned curriculum, yoga pra
                         <!-- end accordion item -->
                     </div>
 
-                    <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> CLICK HERE FOR A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a>
+                    <a class=" icon-btn btn-success contact-icon  padding-one margin-three" href="contact.php" style="background-color: #fe0204;"> BOOK A FREE CONSULTATION       <i class="fa fa-arrow-circle-right white-text"></i></a>
 
                         </div>
                         <!--welcm-text-strip-->

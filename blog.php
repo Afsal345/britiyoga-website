@@ -4,7 +4,7 @@ $posts = blog_posts();
 $cats  = blog_categories();
 $activeCat = isset($_GET['category']) && isset($cats[$_GET['category']]) ? $_GET['category'] : 'all';
 
-$pageTitle = 'Yoga Blog – Tips for Yoga, Meditation & Wellness | ' . SITE_NAME;
+$pageTitle = 'Yoga Blog – Yoga, Meditation & Wellness Tips | ' . SITE_NAME;
 $pageDesc  = 'Practical articles on yoga therapy, meditation, Ayurvedic yoga, back care and corporate wellness from ' . TEACHER_NAME . ', yoga teacher in ' . areas_text() . '.';
 $canonical = 'blog.php';
 $activeNav = 'blog';
@@ -25,7 +25,7 @@ json_ld([
     'description' => $pageDesc,
     'publisher' => ['@id' => url('#business')],
     'blogPost' => array_values(array_map(function ($p) {
-        return ['@type' => 'BlogPosting', 'headline' => $p['title'], 'url' => blog_abs_url($p['slug']), 'datePublished' => $p['date']];
+        return ['@type' => 'BlogPosting', 'headline' => $p['title'], 'url' => blog_abs_url($p['slug']), 'datePublished' => $p['date'] . 'T09:00:00+04:00'];
     }, $posts)),
 ]);
 $extraHead = ob_get_clean();

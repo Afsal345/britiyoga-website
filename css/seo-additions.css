@@ -117,7 +117,9 @@
 
 /* width/height attributes were added to images to prevent layout shift; keep them responsive (zero specificity so theme rules still win) */
 :where(img[width][height]) { height: auto; max-width: 100%; }
-h2.testmnil-titl { text-transform: none; }
+h2.testmnil-titl,
+body.home h3.testmnil-titl.black-text,
+body.home .gallery h3.testmnil-titl { text-transform: none; }
 #home-blog-slider .owl-controls { text-align: center; margin-top: 10px; }
 #home-blog-slider .owl-buttons { position: static; display: inline-block; }
 #home-blog-slider .owl-buttons div { position: static !important; display: inline-block; margin: 0 6px; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; opacity: 1; transform: none; top: auto; left: auto; right: auto; }
