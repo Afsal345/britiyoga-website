@@ -2,4 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home2/britiyoga/public_html/
-    - /bin/sh -c 'tar --exclude=./.git --exclude=./.cpanel.yml --exclude=./.gitignore -cf - . | tar -xf - -C "$DEPLOYPATH"'
+    - /bin/cp -R * $DEPLOYPATH
+    - /bin/cp .htaccess $DEPLOYPATH
