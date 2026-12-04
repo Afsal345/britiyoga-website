@@ -43,6 +43,13 @@ RewriteRule ^blog/([a-z0-9-]+)/?$ blog-post.php?slug=$1 [L,QSA,NC]
 # RewriteRule ^meditation-classes/?$ meditation.php [L]
 </IfModule>
 
+# --- Never serve git data or deploy files (works even if mod_rewrite is off) ---
+<IfModule mod_alias.c>
+    RedirectMatch 404 /\.git
+    RedirectMatch 404 /\.cpanel\.yml
+    RedirectMatch 404 /\.gitignore
+</IfModule>
+
 # --- Deny direct access to logs, configs and source files ---
 <FilesMatch "^(error_log|.*\.(log|ini|md|sh|sql|bak|zip|txt~))$">
     <IfModule mod_authz_core.c>
