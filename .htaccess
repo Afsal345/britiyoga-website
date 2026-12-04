@@ -1,0 +1,123 @@
+# ==========================================================
+#  Briti Yoga – Apache configuration (SEO + speed + security)
+# ==========================================================
+Options -Indexes
+DirectoryIndex index.php
+ErrorDocument 404 /404.php
+ErrorDocument 403 /404.php
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# --- 1. Force https://www. (skipped on localhost so local testing still works) ---
+# If the site sits behind Cloudflare or another proxy and you get a redirect loop,
+# replace the %{HTTPS} line with:  RewriteCond %{HTTP:X-Forwarded-Proto} !https [OR]
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://www.%1%{REQUEST_URI} [L,R=301,NE]
+
+# --- 2. Block non-public files and folders ---
+RewriteRule ^(includes/|error_log|\.git|\.env) - [F,L,NC]
+
+# --- 3. One URL for the home page: /index.php -> / ---
+RewriteCond %{THE_REQUEST} \s/+index\.php[\s?] [NC]
+RewriteRule ^index\.php$ / [R=301,L]
+
+# --- 4. Blog clean URLs: /blog/post-slug -> blog-post.php?slug=post-slug ---
+#     (old-style blog-post.php?slug=... links are 301-redirected to the clean URL)
+RewriteCond %{THE_REQUEST} \s/+blog-post\.php\?slug=([a-z0-9-]+)[\s&] [NC]
+RewriteRule ^blog-post\.php$ /blog/%1? [R=301,L]
+RewriteRule ^blog/?$ /blog.php [R=301,L]
+RewriteRule ^blog/([a-z0-9-]+)/?$ blog-post.php?slug=$1 [L,QSA,NC]
+
+# --- 5. Optional keyword URLs for the main pages (OFF by default) ---
+# The existing .php URLs keep working either way. To switch on, remove the # in front of these lines
+# and then update the internal links, canonical tags and sitemap to the new URLs.
+# RewriteRule ^about/?$            aboutus.php    [L]
+# RewriteRule ^yoga-classes/?$     classes.php    [L]
+# RewriteRule ^yoga-therapy/?$     therapy.php    [L]
+# RewriteRule ^ayurvedic-yoga/?$   ayurvedic.php  [L]
+# RewriteRule ^meditation-classes/?$ meditation.php [L]
+</IfModule>
+
+# --- Deny direct access to logs, configs and source files ---
+<FilesMatch "^(error_log|.*\.(log|ini|md|sh|sql|bak|zip|txt~))$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    # Keep the PDFs (another company's documents in /pdf/) out of Google
+    <FilesMatch "\.(pdf|PDF)$">
+        Header set X-Robots-Tag "noindex, nofollow"
+    </FilesMatch>
+    # Basic security headers
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# --- Compression: Brotli where the host has mod_brotli (smaller), otherwise gzip / deflate ---
+<IfModule mod_brotli.c>
+    AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/xml application/xml application/xhtml+xml application/rss+xml
+    AddOutputFilterByType BROTLI_COMPRESS application/javascript application/x-javascript text/javascript application/json application/ld+json application/manifest+json
+    AddOutputFilterByType BROTLI_COMPRESS image/svg+xml font/ttf font/otf application/vnd.ms-fontobject application/x-font-ttf image/x-icon image/vnd.microsoft.icon
+</IfModule>
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/xhtml+xml application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript application/x-javascript text/javascript application/json application/ld+json application/manifest+json
+    AddOutputFilterByType DEFLATE image/svg+xml font/ttf font/otf application/vnd.ms-fontobject application/x-font-ttf image/x-icon image/vnd.microsoft.icon
+</IfModule>
+<IfModule mod_headers.c>
+    # compressed and uncompressed copies must be cached separately by proxies/CDNs
+    <FilesMatch "\.(html?|php|css|js|json|xml|svg|txt|webmanifest|ico|ttf|otf|eot)$">
+        Header append Vary Accept-Encoding
+    </FilesMatch>
+</IfModule>
+
+# --- Browser caching ---
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault                          "access plus 1 week"
+    ExpiresByType text/html                 "access plus 0 seconds"
+    ExpiresByType application/xml           "access plus 1 hour"
+    ExpiresByType text/css                  "access plus 1 year"
+    ExpiresByType application/javascript    "access plus 1 year"
+    ExpiresByType text/javascript           "access plus 1 year"
+    ExpiresByType image/jpeg                "access plus 6 months"
+    ExpiresByType image/png                 "access plus 6 months"
+    ExpiresByType image/webp                "access plus 6 months"
+    ExpiresByType image/svg+xml             "access plus 6 months"
+    ExpiresByType image/x-icon              "access plus 1 year"
+    ExpiresByType image/vnd.microsoft.icon  "access plus 1 year"
+    ExpiresByType font/woff2                "access plus 1 year"
+    ExpiresByType font/woff                 "access plus 1 year"
+    ExpiresByType application/font-woff     "access plus 1 year"
+    ExpiresByType font/ttf                  "access plus 1 year"
+    ExpiresByType application/vnd.ms-fontobject "access plus 1 year"
+    ExpiresByType application/manifest+json "access plus 1 week"
+</IfModule>
+<IfModule mod_headers.c>
+    # CSS/JS: the site's own files are linked with ?v=<file time>, so a changed file gets a new URL -> safe to cache 1 year.
+    # Fonts never change -> 1 year. Images -> 6 months (same as the Expires rules above).
+    <FilesMatch "\.(css|js|woff2?|ttf|otf|eot)$">
+        Header set Cache-Control "public, max-age=31536000"
+    </FilesMatch>
+    <FilesMatch "\.(jpe?g|png|gif|webp|avif|svg|ico)$">
+        Header set Cache-Control "public, max-age=15552000"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType application/manifest+json .webmanifest
+    AddType font/woff2 .woff2
+    AddType image/webp .webp
+</IfModule>

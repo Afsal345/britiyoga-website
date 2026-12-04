@@ -1,0 +1,8 @@
+/* Briti Yoga – speed helpers (added Nov 2026). The <picture class="wp"> wrapper used for WebP images
+   must not change layout, so it is removed from the box tree and the <img> lays out exactly as before. */
+picture.wp{display:contents}
+picture.wp>source{display:none}
+/* Home hero: give each slide the slider's width from the first paint (container query units), instead of the
+   images' natural 1920px until slider.js runs – this removed the desktop layout shift. slider.js still sets the same px width. */
+body.home .slider-container{container-type:inline-size}
+body.home .slider-container .slider .slide{width:100cqw}

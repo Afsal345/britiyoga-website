@@ -1,0 +1,15 @@
+# Briti Yoga – robots.txt
+User-agent: *
+Disallow: /pdf/
+Disallow: /includes/
+Disallow: /error_log
+Disallow: /newsletter.php
+Disallow: /404.php
+Disallow: /*?newsletter=
+# keep CSS, JS and images crawlable so Google can render pages
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /images-new/
+
+Sitemap: https://www.britiyoga.com/sitemap.xml
